@@ -1,6 +1,6 @@
 # Awesome Free Developer Tools
 A practical collection of tools for everyday software engineering. Free access is not the same as an open-source license; each entry distinguishes them.
-**60 entries** • JSON dataset • Offline search CLI
+**61 entries** • JSON dataset • Offline search CLI
 ## Contents
 - [Editors](#editors)
 - [Version control](#version-control)
@@ -48,6 +48,7 @@ A practical collection of tools for everyday software engineering. Free access i
 ## API development
 | Tool | Access model | Best for |
 | --- | --- | --- |
+| [BestJSON](https://bestjson.com/) | Free hosted proprietary tools; no account required | Format, validate and compare JSON locally in the browser |
 | [Bruno](https://www.usebruno.com/) | Open-source core; optional paid features | File-based API request collections |
 | [HTTPie CLI](https://httpie.io/cli) | Open source | Readable terminal HTTP requests |
 | [Hoppscotch](https://hoppscotch.io/) | Open-source core; hosted plans vary | Browser API testing |
