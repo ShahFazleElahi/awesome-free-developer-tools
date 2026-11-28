@@ -134,6 +134,13 @@
   },
   {
     "category": "API development",
+    "name": "BestJSON",
+    "url": "https://bestjson.com/",
+    "access": "Free hosted proprietary tools; no account required",
+    "use": "Format, validate and compare JSON locally in the browser"
+  },
+  {
+    "category": "API development",
     "name": "Bruno",
     "url": "https://www.usebruno.com/",
     "access": "Open-source core; optional paid features",
