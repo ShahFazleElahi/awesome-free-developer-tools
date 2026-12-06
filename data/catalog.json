@@ -418,5 +418,12 @@
     "url": "https://huggingface.co/",
     "access": "Free access varies by model and service",
     "use": "Discover models and datasets"
+  },
+  {
+    "category": "Local AI",
+    "name": "Orkas",
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "access": "MIT source build, optional model and service costs",
+    "use": "Use a compatible local model endpoint in a desktop agent workspace"
   }
 ]
