@@ -1,6 +1,6 @@
 # Awesome Free Developer Tools
 A practical collection of tools for everyday software engineering. Free access is not the same as an open-source license; each entry distinguishes them.
-**60 entries** • JSON dataset • Offline search CLI
+**61 entries** • JSON dataset • Offline search CLI
 ## Contents
 - [Editors](#editors)
 - [Version control](#version-control)
@@ -117,6 +117,7 @@ A practical collection of tools for everyday software engineering. Free access i
 | [Ollama](https://ollama.com/) | Free local runtime; model licenses vary | Run compatible models locally |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | Open source | Local model inference |
 | [Hugging Face Hub](https://huggingface.co/) | Free access varies by model and service | Discover models and datasets |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | MIT source build, optional model and service costs | Use a compatible local model endpoint in a desktop agent workspace |
 
 ## Search locally
 Requires Python 3.9+; no dependencies.
