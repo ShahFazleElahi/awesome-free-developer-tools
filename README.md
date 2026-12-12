@@ -1,6 +1,6 @@
 # Awesome Free Developer Tools
 A practical collection of tools for everyday software engineering. Free access is not the same as an open-source license; each entry distinguishes them.
-**60 entries** • JSON dataset • Offline search CLI
+**61 entries** • JSON dataset • Offline search CLI
 ## Contents
 - [Editors](#editors)
 - [Version control](#version-control)
@@ -74,6 +74,7 @@ A practical collection of tools for everyday software engineering. Free access i
 | [Jest](https://jestjs.io/) | Open source | JavaScript unit testing |
 | [pytest](https://docs.pytest.org/) | Open source | Python tests |
 | [k6](https://grafana.com/oss/k6/) | Open source CLI | Load test owned or authorized services |
+| [Kunavo streaming tool-call fixtures](https://github.com/cooldk/kunavo-examples/tree/main/streaming-tool-calls) | MIT, offline, no API key | Test how a client assembles interleaved tool arguments from synthetic streams |
 
 ## Code quality
 | Tool | Access model | Best for |
