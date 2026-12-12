@@ -259,6 +259,13 @@
     "use": "Load test owned or authorized services"
   },
   {
+    "category": "Testing",
+    "name": "Kunavo streaming tool-call fixtures",
+    "url": "https://github.com/cooldk/kunavo-examples/tree/main/streaming-tool-calls",
+    "access": "MIT, offline, no API key",
+    "use": "Test how a client assembles interleaved tool arguments from synthetic streams"
+  },
+  {
     "category": "Code quality",
     "name": "ESLint",
     "url": "https://eslint.org/",
