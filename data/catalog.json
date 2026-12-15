@@ -336,6 +336,13 @@
     "use": "Infrastructure as code"
   },
   {
+    "category": "DevOps",
+    "name": "Depyore",
+    "url": "https://github.com/uniqueopensource/depyore",
+    "access": "Open source (MIT)",
+    "use": "Rebuild dependency environments for older Python and Node.js projects"
+  },
+  {
     "category": "Security",
     "name": "Gitleaks",
     "url": "https://github.com/gitleaks/gitleaks",
