@@ -93,6 +93,7 @@ A practical collection of tools for everyday software engineering. Free access i
 | [GitHub Actions](https://docs.github.com/actions) | Hosted quotas and terms apply | Automated CI/CD workflows |
 | [Vercel](https://vercel.com/) | Hobby tier subject to terms and limits | Deploy compatible personal projects |
 | [OpenTofu](https://opentofu.org/) | Open source | Infrastructure as code |
+| [BloodKit](https://github.com/z99wE/BloodKit) | Open source (MIT) | Package Blood→Wasm npm modules with ABI checks + CI release validation |
 
 ## Security
 | Tool | Access model | Best for |
