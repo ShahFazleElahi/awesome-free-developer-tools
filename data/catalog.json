@@ -336,6 +336,13 @@
     "use": "Infrastructure as code"
   },
   {
+    "category": "DevOps",
+    "name": "Zipline",
+    "url": "https://zipline.fast/",
+    "access": "Hosted free tier of 12,000 vCPU-minutes a month; paid beyond it",
+    "use": "Linux runners for GitHub Actions"
+  },
+  {
     "category": "Security",
     "name": "Gitleaks",
     "url": "https://github.com/gitleaks/gitleaks",
